@@ -1,6 +1,8 @@
 # bpic12-dynaplex-bep
 Dynamic task assignment of resources to case activities after a case arrives in a financial institution using dynaplex.
 
+Before running the simulation, extract financial_log.zip and place financial_log.csv beside the v16 Python script. The simulation reads the extracted CSV, not the ZIP.
+
 First time in terminal paste and run this: 
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r .\requirements.txt
